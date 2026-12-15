@@ -63,6 +63,7 @@ const styles = StyleSheet.create({
         width: "100%",
         aspectRatio: 1,
     },
+<<<<<<< HEAD
         tombolFavorit: { 
         position: 'absolute', 
         top: 8, 
@@ -75,6 +76,20 @@ const styles = StyleSheet.create({
         justifyContent: 'center', 
         boxShadow: '0px 1px 4px rgba(0, 0, 0, 0.12)', 
     }, 
+=======
+    tombolFavorit: {
+        position: "absolute",
+        top: 8,
+        right: 8,
+        width: 34,
+        height: 34,
+        borderRadius: 17,
+        backgroundColor: WARNA.kartu,
+        alignItems: "center",
+        justifyContent: "center",
+        boxShadow: "0px 1px 4px rgba(0, 0, 0, 0.12)",
+    },
+>>>>>>> 96234e62480ecb4148166dd7c8d96391a6f9c83f
     info: {
         padding: 12,
         gap: 4,
