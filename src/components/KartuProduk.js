@@ -2,9 +2,14 @@ import { Image, Pressable, StyleSheet, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { WARNA } from "@/constants/warna";
 
-export default function KartuProduk({ produk, favorit, onTekanFavorit }) {
+export default function KartuProduk({
+    produk,
+    favorit,
+    onTekan,
+    onTekanFavorit,
+}) {
     return (
-        <View style={styles.kartu}>
+        <Pressable style={styles.kartu} onPress={onTekan}>
             <View style={styles.wadahGambar}>
                 <Image
                     source={{ uri: produk.thumbnail }}
@@ -41,7 +46,7 @@ export default function KartuProduk({ produk, favorit, onTekanFavorit }) {
                     </View>
                 </View>
             </View>
-        </View>
+        </Pressable>
     );
 }
 
@@ -63,19 +68,6 @@ const styles = StyleSheet.create({
         width: "100%",
         aspectRatio: 1,
     },
-        tombolFavorit: { 
-        position: 'absolute', 
-        top: 8, 
-        right: 8, 
-        width: 34, 
-        height: 34, 
-        borderRadius: 17, 
-        backgroundColor: WARNA.kartu, 
-        alignItems: 'center', 
-        justifyContent: 'center', 
-        boxShadow: '0px 1px 4px rgba(0, 0, 0, 0.12)', 
-    }, 
-
     tombolFavorit: {
         position: "absolute",
         top: 8,
@@ -88,7 +80,6 @@ const styles = StyleSheet.create({
         justifyContent: "center",
         boxShadow: "0px 1px 4px rgba(0, 0, 0, 0.12)",
     },
-
     info: {
         padding: 12,
         gap: 4,
